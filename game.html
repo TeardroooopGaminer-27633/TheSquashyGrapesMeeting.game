@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Squashy Grapes Meeting</title>
+  <style>
+    body {
+      margin: 0;
+      background: #000070;
+      color: #ffffff;
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+    }
+    #hud {
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #00ff00;
+    }
+    canvas {
+      border: 4px solid #00ff00;
+      background: #141b2e;
+      image-rendering: pixelated;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <div id="hud">
+      Level: <span id="lvl-num">1</span> / 30 |
+      Character: <span id="char-name">leafy</span> (1-4 to switch, R to restart)
+    </div>
+    <canvas id="game" width="640" height="400"></canvas>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
