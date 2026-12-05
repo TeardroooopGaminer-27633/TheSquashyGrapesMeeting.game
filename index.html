@@ -33,6 +33,15 @@
       box-shadow: 0 0 0 4px #000070;
     }
 
+    #game-logo {
+      display: block;
+      max-width: 100%;
+      max-height: 150px;
+      width: auto;
+      height: auto;
+      margin: 0 auto 14px;
+    }
+
     #landing-screen h1 {
       margin: 0 0 10px;
       font-size: 2rem;
@@ -92,6 +101,12 @@
 <body>
   <div id="portal-shell">
     <section id="landing-screen" aria-label="Game Portal">
+      <img
+        id="game-logo"
+        src="logey.svg"
+        alt="The Squashy Grapes Meeting logo"
+        onerror="this.style.display='none'"
+      />
       <h1>THE SQUASHY GRAPES MEETING</h1>
       <p>30 puzzle-platformer stages with switches, gates, crates, springs, and character swaps.</p>
       <button id="play-btn" type="button">PLAY</button>
