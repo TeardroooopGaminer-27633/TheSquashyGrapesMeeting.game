@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" role="img" aria-label="The Squashy Grapes Meeting Logo">
+  <defs>
+    
+    <radialGradient id="innerRingGrad" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#FFFEC8" />
+      <stop offset="75%" stop-color="#F7F59A" />
+      <stop offset="100%" stop-color="#E1DF76" />
+    </radialGradient>
+
+    
+    <linearGradient id="grapeBodyGrad" x1="20%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#35B828" />
+      <stop offset="55%" stop-color="#229918" />
+      <stop offset="100%" stop-color="#156E0E" />
+    </linearGradient>
+
+    
+    <linearGradient id="grapeShadeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E4F09" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0E4F09" stop-opacity="0.25" />
+    </linearGradient>
+
+    
+    <filter id="dropShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="0" flood-color="#000000" flood-opacity="0.85" />
+    </filter>
+  </defs>
+
+  
+  <g id="squashy-grapes-badge" transform="translate(128, 140)">
+    
+    <circle cx="3" cy="6" r="106" fill="#000000" fill-opacity="0.32" />
+
+    
+    <circle cx="0" cy="0" r="104" fill="#00940A" />
+    <circle cx="0" cy="0" r="104" fill="none" stroke="#111522" stroke-width="4" />
+
+    
+    <circle cx="0" cy="0" r="81" fill="url(#innerRingGrad)" />
+
+    
+    <g transform="rotate(24)">
+      <ellipse cx="0" cy="0" rx="50" ry="69" fill="url(#grapeBodyGrad)" />
+      <ellipse cx="0" cy="0" rx="50" ry="69" fill="url(#grapeShadeGrad)" />
+
+      
+      <ellipse cx="-16" cy="-28" rx="9" ry="15" transform="rotate(-18 -16 -28)" fill="#FFFFFF" />
+    </g>
+  </g>
+
+  
+  <g id="title-text" transform="translate(262, 100)" font-family="&#39;Arial Black&#39;, &#39;Trebuchet MS&#39;, Impact, sans-serif" font-weight="900" filter="url(#dropShadow)">
+    
+    <g fill="none" stroke="#000000" stroke-linejoin="round" stroke-linecap="round">
+      <text x="0" y="0" font-size="26" letter-spacing="4" stroke-width="6">THE</text>
+      <text x="0" y="50" font-size="52" letter-spacing="1.5" stroke-width="9">SQUASHY GRAPES</text>
+      <text x="2" y="102" font-size="46" letter-spacing="3" stroke-width="8.5">MEETING</text>
+    </g>
+
+    
+    <g fill="#FFFFFF">
+      <text x="0" y="0" font-size="26" letter-spacing="4">THE</text>
+      <text x="0" y="50" font-size="52" letter-spacing="1.5">SQUASHY GRAPES</text>
+      <text x="2" y="102" font-size="46" letter-spacing="3">MEETING</text>
+    </g>
+  </g>
+</svg>
